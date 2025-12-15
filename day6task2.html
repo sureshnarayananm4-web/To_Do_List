@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Average Mark</h2>
+    <input id="s1" type="number" placeholder="Subject 1" /><br>
+    <input id="s2" type="number" placeholder="Subject 2" /><br>
+    <input id="s3" type="number" placeholder="Subject 3" /><br>
+    <input id="s4" type="number" placeholder="Subject 4" /><br>
+    <input id="s5" type="number" placeholder="Subject 5" /><br>
+
+    <button onclick="check()">Check Result</button>
+
+    <script>
+      function check() {
+        let a = Number(s1.value);
+        let b = Number(s2.value);
+        let c = Number(s3.value);
+        let d = Number(s4.value);
+        let e = Number(s5.value);
+
+        let avg = (a + b + c + d + e) / 5;
+
+        if (avg <= 35) {
+          console.log("Additional class is required");
+        } 
+        else {
+          console.log("You are good to go");
+        }
+      }
+      
+      
+      
+    </script>
+    <br><br><br>
+  </body>
+</html>
+
+<br /><br /><br />

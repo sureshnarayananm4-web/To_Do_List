@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*  result = []
+while {
+    a = int(input("Select Any one: 1.Upload Details \n 2.View Result \n 3.Exit "))
+}
+    if (a==1)
+        b = int(input("Enter The No of Students: "))
+        for i in range(b):
+                reg_number = int(input("Enter Student Register Number(Use Unique): "))
+                st_name = input("Enter the student name: ")
+                m1 = int(input("Enter the Mark1:"))
+                m2 = int(input("Enter the Mark2:"))
+                m3 = int(input("Enter the Mark3:"))
+                m4 = int(input("Enter the Mark4:"))
+                m5 = int(input("Enter the Mark5:"))
+                
+                result.extend([reg_number,st_name,m1,m2,m3,m4,m5])
+            
+           
+    if a==2:
+        check_regnum = int(input("Enter The Register Number: "))
+        for i in range(0,len(result),7):
+            if result[i] == check_regnum:
+                    console.log("REGISTER NUMBER ",result[i])
+                    print("NAME",result[i+1])
+                    # Here Check the mark pass or fail
+                    z1=result[i+2]
+                    z2=result[i+3]
+                    z3=result[i+4]
+                    z4=result[i+5]
+                    z5=result[i+6]
+                    
+                    console.log("Mark1",z1)
+                    console.log("Mark2",z2)
+                    console.log("Mark3",z3)
+                    console.log("Mark4",z4)
+                    console.log("Mark5",z5)
+                    total_mark = z1+z2+z3+z4+z5
+                    console.log("Total=",total_mark)
+                    
+                    if z1>=35 and z2>=35 and z3>=35 and z4>=35 and z5>=35:
+                        console.log("Result is Pass")
+                    else:
+                        console.log("Result is Fail")
+            else:
+                console.log("Invalid Register Number")
+    elif a==3:
+        console.log("program end")
+        break*/
+
+      // Simple student result program - run in browser console
+
+      let students = []; // will store objects: { reg, name, marks: [m1..m5] }
+
+      while (true) {
+        let choice = prompt(
+          "Select any one:\n1. Upload Details\n2. View Result\n3. Exit"
+        );
+        if (choice === null) {
+          // user pressed Cancel
+          console.log("Program ended by user.");
+          break;
+        }
+        choice = choice.trim();
+
+        if (choice === "1") {
+          // Upload details
+          let nStr = prompt("Enter the number of students to add:");
+          if (nStr === null) continue;
+          let n = Number(nStr);
+          if (isNaN(n) || n <= 0) {
+            console.log("Please enter a valid positive number.");
+            continue;
+          }
+
+          for (let i = 0; i < n; i++) {
+            let regStr = prompt("Enter student register number (use unique):");
+            if (regStr === null) break;
+            let reg = regStr.trim();
+
+            let name = prompt("Enter the student name:");
+            if (name === null) break;
+
+            // read 5 marks, simple validation
+            let marks = [];
+            for (let j = 1; j <= 5; j++) {
+              let mStr = prompt(`Enter Mark ${j} (0-100) for ${name}:`);
+              if (mStr === null) {
+                marks = null;
+                break;
+              }
+              let m = Number(mStr);
+              if (isNaN(m) || m < 0) m = 0;
+              marks.push(m);
+            }
+            if (marks === null) break;
+
+            // store student
+            students.push({ reg, name: name.trim(), marks });
+            console.log(`Saved: ${name.trim()} (Reg: ${reg})`);
+          }
+        } else if (choice === "2") {
+          // View result by register number
+          if (students.length === 0) {
+            console.log("No student data available. Upload first.");
+            continue;
+          }
+          let checkReg = prompt("Enter the Register Number to view result:");
+          if (checkReg === null) continue;
+          checkReg = checkReg.trim();
+
+          // find student
+          let found = students.find((s) => s.reg === checkReg);
+          if (!found) {
+            console.log("Invalid Register Number — not found.");
+            continue;
+          }
+
+          // show details
+          console.log("REGISTER NUMBER:", found.reg);
+          console.log("NAME:", found.name);
+          found.marks.forEach((m, idx) => console.log(`Mark ${idx + 1}:`, m));
+          let total = found.marks.reduce((a, b) => a + b, 0);
+          console.log("Total =", total);
+
+          // pass rule: all marks >= 35
+          let passed = found.marks.every((m) => m >= 35);
+          console.log("Result is", passed ? "Pass" : "Fail");
+        } else if (choice === "3") {
+          console.log("Program end.");
+          break;
+        } else {
+          console.log("Please enter 1, 2 or 3.");
+        }
+      }
+    </script>
+  </body>
+</html>

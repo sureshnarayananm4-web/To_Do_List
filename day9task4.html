@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #one{
+            background-color: pink;
+            height: 100px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h2 onclick="suresh()">hiii</h2>
+    <div id="one">
+        <div id="two">
+            <div id="three">
+                <h3>my project</h3>
+            </div>
+        </div>
+    </div>
+    <script>
+    function suresh(){
+        a=document.getElementById("one")
+        a.style.backgroundColor="gray"
+        a.style.height="300px"
+        a.style.width="600px"
+        a.style.transitionDuration="3s"
+
+        b=a.querySelectorAll("two")
+        b[0].style.backgroundColor="pink"
+        b[0].style.height="400px"
+        b[0].style.width="500px"
+        b[0].style.transitionDuration="3s"
+
+        c=b[0].querySelector("#three")
+        c.style.backgroundColor="green"
+        c.style.height="300px"
+        c.style.width="400px"
+        c.style.transitionDuration="3s"
+
+
+        d=c.querySelector("h3")
+        d.style.backgroundColor="yellow"
+        d.style.height="100px"
+        d.style.width="100px"
+        d.style.transitionDuration="3s"
+        
+
+        console.log(d)
+    }
+
+    </script>
+    
+</body>
+</html>

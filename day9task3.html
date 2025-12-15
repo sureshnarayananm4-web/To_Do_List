@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: darkblue;
+            height: 200px;
+            width: 170px;
+        }
+    </style>
+</head>
+<body>
+    <div id="one" onclick="abc()">
+
+    </div>
+    <script>
+        c=40
+        d=37
+        console.log("c value is",c,"d value is",d)
+       // console.log(c value is ${c} d value is ${d})
+        
+        a=document.getElementById("one")
+        function abc(){
+             a.innerHtML=`<h1> my project </h1>
+            <img src="./birds.jpeg">
+            <ul>
+                <li> html </li>
+                </ul>`
+            a.style.backgroundColor="green"
+            a.style.height="300px"
+            a.style.width="200px"
+            a.style.transitionDuration="3s"
+            console.log(a)
+        }
+    </script>
+</body>
+</html>

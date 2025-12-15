@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Area Example</title>
+  <style>
+    #para {
+      background-color: pink;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-rows: 100px 100px 100px 100px;
+      grid-gap: 30px;
+
+      /* Define named areas for layout
+        grid-template-areas: "one one  two";
+      
+      */
+    
+      grid-template-areas:
+        "one one two two"
+        "one one two two"
+        "th fo fi fi"
+        "th fo fi fi";
+    }
+
+    /* Assign each grid item to a named area */
+    #one { background-image: src(); 
+        grid-area: one; 
+    }
+    #two { background-color: orange; 
+        grid-area: two;
+     }
+    #th { background-color: red; } /* not used in layout */
+    #fo { background-color: greenyellow; grid-area: fo; }
+    #fi {
+         background-color: brown; 
+         grid-area: fi; }
+    #si { 
+        background-color: purple; 
+        grid-area: si;
+     }
+    #se {
+         background-color: red; 
+         grid-area: se;
+         }
+    #ei { 
+        background-color: green; 
+        grid-area: ei;
+     }
+  </style>
+</head>
+<body>
+  <div id="para">
+    <div id="one"></div>
+    <div id="two"></div>
+    <div id="th"></div>
+    <div id="fo"></div>
+    <div id="fi"></div>
+    <div id="si"></div>
+    <div id="se"></div>
+    <div id="ei"></div>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Area Example</title>
+  <style>
+    #para {
+      background-color: pink;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 100px 100px 100px;
+      grid-gap: 10px;
+
+      /* Define named areas for layout
+        grid-template-areas: "one one  two";
+      
+      */
+    
+      grid-template-areas:
+        "one two two"
+        "one fi si"
+        "fo se se";
+    }
+
+    /* Assign each grid item to a named area */
+    #one { background-color: aqua; 
+        grid-area: one; 
+    }
+    #two { background-color: orange; 
+        grid-area: two;
+     }
+    #th { background-color: olive; } /* not used in layout */
+    #fo { background-color: greenyellow; grid-area: fo; }
+    #fi {
+         background-color: brown; 
+         grid-area: fi; }
+    #si { 
+        background-color: purple; 
+        grid-area: si;
+     }
+    #se {
+         background-color: violet; 
+         grid-area: se;
+         }
+    #ei { 
+        background-color: green; 
+        grid-area: ei;
+     }
+  </style>
+</head>
+<body>
+  <div id="para">
+    <div id="one"></div>
+    <div id="two"></div>
+    <div id="th"></div>
+    <div id="fo"></div>
+    <div id="fi"></div>
+    <div id="si"></div>
+    <div id="se"></div>
+    <div id="ei"></div>
+  </div>
+</body>
+</html>

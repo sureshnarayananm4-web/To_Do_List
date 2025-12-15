@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    /*// Ask user for input
+    let user = prompt("Enter one: stone, paper, or scissors");
+
+    // Convert to lowercase to avoid mistakes
+    user = user.toLowerCase();
+
+    // Computer random choice
+    let choices = ["stone", "paper", "scissors"];
+    let comp = choices[Math.floor(Math.random() * 3)];
+
+    // Show computer choice
+    alert("Computer chose: " + comp);
+
+    // Decide winner
+    if (user === comp) {
+        alert("It's a Tie!");
+    } 
+    else if (
+        (user === "stone" && comp === "scissors") ||
+        (user === "paper" && comp === "stone") ||
+        (user === "scissors" && comp === "paper")
+    ) {
+        alert("You WIN!");
+    } 
+    else {
+        alert("You LOSE!");
+    }*/
+    
+
+
+
+   // Ask user for input
+    /*let user = prompt("Enter one: 1.stone, 2.paper, 3.scissors");
+    user = user.toLowerCase();
+
+    // Computer random choice
+    let choices = ["1.stone", "2.paper", "3.scissors"];
+    let comp = choices[Math.floor(Math.random() * 3)];
+
+    console.log("You chose:", user);
+    console.log("Computer chose:", comp);
+
+    // Decide winner
+    if (user === comp) {
+        console.log("Result: It's a Tie!");
+    } 
+    else if (
+        (user === "stone" && comp === "scissors") ||
+        (user === "paper" && comp === "stone") ||
+        (user === "scissors" && comp === "paper")
+    ) {
+        console.log("Result: You WIN!");
+    } 
+    else {
+        console.log("Result: You LOSE!");
+    }*/
+
+    
+    // Ask user for number input
+    let user = Number(prompt("Enter 1 = stone, 2 = paper, 3 = scissors"));
+
+    // Convert number to actual choice
+    let choices = ["stone", "paper", "scissors"];
+    let userChoice = choices[user - 1];
+
+    // Computer random choice
+    let comp = choices[Math.floor(Math.random() * 3)];
+
+    console.log("You chose:", userChoice);
+    console.log("Computer chose:", comp);
+
+    // Decide winner
+    if (userChoice === comp) {
+        console.log("Result: It's a Tie!");
+    } 
+    else if (
+        (userChoice === "stone" && comp === "scissors") ||
+        (userChoice === "paper" && comp === "stone") ||
+        (userChoice === "scissors" && comp === "paper")
+    ) {
+        console.log("Result: You WIN!");
+    } 
+    else {
+        console.log("Result: You LOSE!");
+    }
+
+
+</script>
+</body>
+</html>

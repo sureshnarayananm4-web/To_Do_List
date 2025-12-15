@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      div{
+         background-color: aqua;
+         height: 300px;
+         width:100%;
+         display: flex;
+         
+
+         
+      }
+      div h2{
+         color:red;
+         background-color: gray;
+         margin: 10px;
+         height: fit-content;
+         
+         /*
+               height: 100px;
+               height: fit-content;
+
+         
+         */
+      }
+
+      #th{
+         flex-grow: 2;
+
+      }
+      #fo{
+         flex-grow:4;
+      }
+      #fi{
+         flex-grow: 1;
+      }
+      
+   </style>
+</head>
+<body>
+   
+   <div>
+      <h2 id="th">hello</h2>
+      <h2 id="fo">hello</h2>
+       <h2 id="fi">hello</h2>
+      
+   
+   </div>
+   
+</body>
+</html>
+
+<br>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      #one{
+         background-color: gray;
+         display: flex;
+         flex-wrap: wrap;
+         justify-content: space-evenly;
+         /*
+               flex-wrap: nowrap;
+               flex-wrap: wrap-reverse;
+                flex-wrap: wrap;
+
+
+               2 dimetion
+               one dimention
+
+         
+         
+         */
+         
+      }
+      #one div{
+         background-color: pink;
+         margin: 10px;
+         flex-basis: 30%;
+
+      }
+      #one div img{
+         max-height: 200px;
+         margin: 30px;
+      }
+        #one div h3{
+         background-color: greenyellow;
+         margin: 30px;
+         padding-left: 3px;
+         height: fit-content;
+        }
+        /*
+          height: 100px;
+
+          height: fit-content;
+        */
+   </style>
+</head>
+<body>
+   <div id="one">
+      <div>
+         <h3>img here</h3>
+         <img src="./bir.jpeg">
+      </div>
+
+   </div>
+   
+</body>
+</html>
+
+
+<br>
+
+

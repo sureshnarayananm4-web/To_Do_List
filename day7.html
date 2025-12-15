@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Electricity Bill</h2>
+    <script>
+      unit = 73;
+      if (unit > 0 && unit <= 50) {
+        costofperunit = 7;
+        Totalcost = (unit * costofperunit);
+        GST = (Totalcost * 5 / 100);
+        TotalcostwithGST = (GST + Totalcost);
+        console.log("Your in 1st Section");
+        console.log("Per unit cost", costofperunit);
+        console.log("Total cost", Totalcost);
+        console.log("cost of GST", GST);
+        console.log("Total cost with GST", TotalcostwithGST);
+      }
+      if (unit >= 51 && unit <= 100) {
+        costofperunit = 12;
+        Totalcost = (unit * costofperunit);
+        GST = (Totalcost * 5 / 100);
+        TotalcostwithGST = (GST + Totalcost);
+        console.log("Your in 2nd Section");
+        console.log("Per unit cost", costofperunit);
+        console.log("Total cost", Totalcost);
+        console.log("cost of GST", GST);
+        console.log("Total cost with GST", TotalcostwithGST);
+      }
+      if (unit >= 101) {
+        costofperunit = 15;
+        Totalcost = (unit * costofperunit);
+        GST = (Totalcost * 5 / 100);
+        TotalcostwithGST = (GST + Totalcost);
+        console.log("Your in 3rd Section");
+        console.log("Per unit cost", costofperunit);
+        console.log("Total cost", Totalcost);
+        console.log("cost of GST", GST);
+        console.log("Total cost with GST", TotalcostwithGST);
+      }
+    </script>
+  </body>
+</html>

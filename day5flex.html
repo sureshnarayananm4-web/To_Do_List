@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      #one{
+         background-color: aqua;
+         height: 200px;
+         width: 200px;
+         position:relative;
+         left: 110px;
+         top: 140px;
+        
+         /*
+                  position: static;
+
+           position: relative;
+         left: 50px;
+         top: 70px;
+          margin-top: 70px;
+         margin-left: 50px;
+         
+         */
+      }
+      #two{
+         background-color: pink;
+         height: 200px;
+         width: 200px;
+         position: relative;
+         left: 60px;
+         top: 70px;
+         z-index: 2;
+      }
+      #th{
+         background-color: greenyellow;
+         height: 200px;
+         width: 200px;
+         position: relative;
+         top: 3px;
+         z-index: 3;
+      }
+   </style>
+</head>
+<body>
+   <div id="one"></div>
+   <div id="two"></div>
+   <div id="th"></div>
+
+   
+</body>
+</html>

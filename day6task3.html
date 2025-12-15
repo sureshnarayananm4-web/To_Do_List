@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h3>Traffic Light Rules</h3>
+    <input id="light" type="text" placeholder="Enter color" />
+    <button onclick="check()">Check</button>
+
+    <script>
+      function check() {
+        let Trafficlight = light.value;
+
+        if (Trafficlight == "red") {
+          console.log("Stop.");
+        } else if (Trafficlight == "yellow") {
+          console.log("Get Ready");
+        } else if (Trafficlight == "green") {
+          console.log("Go.");
+        } else {
+          console.log("Invalid color");
+        }
+      }
+    </script>
+  </body>
+</html>

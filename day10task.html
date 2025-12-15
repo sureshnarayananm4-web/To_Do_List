@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input value="" id="one" onkeydown="abc()" />
+
+    <p></p>
+    <p id="four"></p>
+    <script>
+      function abc() {
+        a = document.getElementById("one");
+        b = document.getElementById("four");
+
+        b.textContent = a.value;
+      }
+    </script>
+  </body>
+</html>
+<br />
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /* a=[10,20,30,40]
+       // a[0]
+        //a[1]
+     for(i=0;i<a.length;i++)
+     {
+        console.log(a[i])
+     }*/
+
+      name1 = "Surya";
+      (m1_1 = 70), (m1_2 = 80), (m1_3 = 32), (m1_4 = 44), (m1_5 = 55);
+
+      name2 = "Vijay";
+      (m2_1 = 50), (m2_2 = 63), (m2_3 = 33), (m2_4 = 74), (m2_5 = 45);
+
+      name3 = "Ajay";
+      (m3_1 = 60), (m3_2 = 60), (m3_3 = 35), (m3_4 = 50), (m3_5 = 68);
+
+      name4 = "Suresh";
+      (m4_1 = 57), (m4_2 = 70), (m4_3 = 50), (m4_4 = 46), (m4_5 = 58);
+
+      surya_pass =
+        m1_1 >= 35 && m1_2 >= 35 && m1_3 >= 35 && m1_4 >= 35 && m1_5 >= 35;
+      vijay_pass =
+        m2_1 >= 35 && m2_2 >= 35 && m2_3 >= 35 && m2_4 >= 35 && m2_5 >= 35;
+      ajay_pass =
+        m3_1 >= 35 && m3_2 >= 35 && m3_3 >= 35 && m3_4 >= 35 && m3_5 >= 35;
+      suresh_pass =
+        m4_1 >= 35 && m4_2 >= 35 && m4_3 >= 35 && m4_4 >= 35 && m4_5 >= 35;
+
+      if (surya_pass) {
+        console.log("Passed student: " + name1);
+      }
+
+        if (vijay_pass){ 
+          console.log("Passed student: " + name2);
+      }
+
+        if (ajay_pass){ 
+          console.log("Passed student: " + name3);
+      }
+
+        if (suresh_pass) {
+          console.log("Passed student: " + name4);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="one">hii</h1>
+    <button id="bu">add</button>
+    <h5 id="two">my project</h5>
+    <button id="bu2">show</button>
+    <script>
+
+        a=document.getElementById("one")
+        b=document.getElementById("bu")
+
+        a1=document.getElementById("two")
+        b1=document.getElementById("bu2")
+
+
+
+
+
+    function abc(){
+        a.style.color="red"
+        a.style.backgroundColor="gray"
+    }
+    b.addEventListener("click",abc,false)
+    b.removeEventListener("click",abc,false)
+
+    //a=()=>{} 
+
+    b1.addEventListener("click",()=>{
+        a1.style.color="blue"
+        a1.style.backgroundColor="pink"
+
+    })
+
+
+
+    </script>
+    
+</body>
+</html>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        "use strict"
+        try{ 
+         let a=10
+         b=20
+        console.log(a+b)
+         a=[10,20,"hii"]
+        console.log(a[1])
+        }
+        catch(e){
+            console.log(e,"error showww")
+            console.error(e,"error showww")
+            //console.table(e,"error showww")
+           // console.warn(e,"error showww")
+            //console.error(e.message,"error showww")
+           //console.error(e.stack,"error showww")
+
+
+
+
+    
+        }
+        //strin,num,math,switch,,ternary,classobj,hignr order
+
+      
+    </script>
+    
+</body>
+</html>
